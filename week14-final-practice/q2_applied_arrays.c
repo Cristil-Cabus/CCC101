@@ -1,3 +1,7 @@
+//NAME: CRISTIL L. CABUS //
+//SECTION: B182.1 //
+//CCC101 //
+
 #include <stdio.h>
 
 // Function to search for a target number in the array
