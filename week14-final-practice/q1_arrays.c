@@ -3,9 +3,13 @@
 #define SIZE 6
 
 int main() {
+<<<<<<< Updated upstream
     
     // Declare variables and initialize the necessary values
     int scores[SIZE];
+=======
+    int scores[SIZE]; 
+>>>>>>> Stashed changes
     int sum = 0;
     int highest, lowest;
     int highIndex = 0, lowIndex = 0;
