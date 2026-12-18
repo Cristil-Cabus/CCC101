@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+// Function to search for a target number in the array
 int linearSearch(const int a[], int n, int target) {
     for (int i = 0; i < n; i++) {
         if (a[i] == target) {
@@ -10,6 +11,7 @@ int linearSearch(const int a[], int n, int target) {
     return -1;
 }
 
+// Function to arrange the numbers in ascending order
 void bubbleSort(int a[], int n) {
     int temp;
 
@@ -24,29 +26,36 @@ void bubbleSort(int a[], int n) {
     }
 }
 
+// Main function where the program starts
 int main() {
     int data[6] = {42, 15, 8, 23, 4, 16};
     int Cabus;
     int Cristil;
 
+    // Display the original array
     printf("Original: ");
     for (int i = 0; i < 6; i++) {
         printf("%d ", data[i]);
     }
 
+    // Ask the user for a number to search
     printf("\nEnter a number to search: ");
     scanf("%d", &Cabus);
 
+    // Search for the entered number
     Cristil = linearSearch(data, 6, Cabus);
 
+    // Display whether the number was found
     if (Cabus != -1) {
         printf("Found %d at index %d\n", Cabus, Cristil);
     } else {
         printf("%d not found\n", Cabus);
     }
 
+    // Sort the array using bubble sort
     bubbleSort(data, 6);
 
+    // Display the sorted array
     printf("Sorted: ");
     for (int i = 0; i < 6; i++) {
         printf("%d ", data[i]);
