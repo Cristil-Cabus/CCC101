@@ -1,3 +1,7 @@
+//NAME: CRISTIL L. CABUS //
+//SECTION: B182.1 //
+//CCC101 //
+
 #include <stdio.h>
 
 // Function to swap the values of two variables using pointers
